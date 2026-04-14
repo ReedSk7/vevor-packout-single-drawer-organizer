@@ -1,0 +1,12 @@
+# OS and editor noise
+Thumbs.db
+.DS_Store
+
+# OpenSCAD and slicer scratch files
+*.bak
+*.tmp
+*.autosave
+*.csg
+
+# Local slicer exports and machine-specific projects
+*.3mf
