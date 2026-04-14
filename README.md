@@ -92,4 +92,4 @@ PETG:
 
 ## License
 
-This package does not include a final public license selection yet. Before publishing, choose one of the options described in [LICENSE-CHOICE-NEEDED.md](LICENSE-CHOICE-NEEDED.md).
+This repository is licensed under [CC BY 4.0](LICENSE). That means other people can share and adapt the design, including for commercial use, as long as they provide attribution.
