@@ -11,3 +11,6 @@ validation_*
 
 # Local slicer exports and machine-specific projects
 *.3mf
+
+# Local browser automation artifacts
+.playwright-cli/
